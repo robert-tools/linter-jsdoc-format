@@ -4,4 +4,4 @@
 
 ### ⚙️ chore
 
-- setup linter for jsdoc format
+- setup linter for jsdoc format (unstable)

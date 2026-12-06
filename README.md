@@ -13,17 +13,12 @@ npm install @robert.tools/linter-jsdoc-format
 ### 📝 Sample usage
 
 ```typescript
-import { linter-jsdoc-format } from '@robert.tools/linter-jsdoc-format';
+import { customJSDocFormat } from '@robert.tools/linter-jsdoc-format';
 
-linter-jsdoc-format('hello'); // 'linter-jsdoc-format: hello'
+export const rules = {
+    'robertz-jsdoc-format': customJSDocFormat,
+};
 ```
-
-## 🗃️ commands
-
-After an npm install with `npm i` the following commands are available:
-
-* initialize placeholders: `npm run init <semantic>`
-* release a new version: `npm run release <semantic>`
 
 ## ⚖️ Notes
 

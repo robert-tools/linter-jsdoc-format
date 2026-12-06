@@ -1,8 +1,16 @@
-/**
- * 🏷️ typing module
- * @version 1.0.0
- * @date 2026-12-06
- * @license MIT
- * @author Robert Willemelis <github.com/willi84>
- */
-export type SAMPLE = string;
+export type ISSUE = {
+    key: string;
+    loc: LOC;
+    // name: string;
+    // context: CTX;
+};
+type Range = [number, number];
+
+export type PROPERTY_POS = {
+    all: Range;
+    property: Range;
+    type: Range;
+    description: Range;
+    name: Range;
+    emoji: Range;
+};
