@@ -1,21 +1,21 @@
-# 🗂️ @robert.tools/sample
+# 🗂️ @robert.tools/linter-jsdoc-format
 
-<description>
+A linter to verify a correct jsdoc format
 
 ## 📜 Usage
 
 ### 🟢 Installation
 
 ```bash
-npm install @robert.tools/sample
+npm install @robert.tools/linter-jsdoc-format
 ```
 
 ### 📝 Sample usage
 
 ```typescript
-import { <name> } from '@robert.tools/sample';
+import { linter-jsdoc-format } from '@robert.tools/linter-jsdoc-format';
 
-<name>('hello'); // '<name>: hello'
+linter-jsdoc-format('hello'); // 'linter-jsdoc-format: hello'
 ```
 
 ## 🗃️ commands
